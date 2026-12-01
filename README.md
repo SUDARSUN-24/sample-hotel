@@ -45,6 +45,10 @@ sample-hotel/
 
 ---
 
+**On my portfolio:** https://sudasun.vercel.app/#sample-hotel
+
+![Sample Hotel home page on desktop](docs/screenshots/home.webp)
+
 ## Preview it on your computer
 
 ```bash
