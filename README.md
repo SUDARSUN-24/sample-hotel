@@ -1,5 +1,7 @@
 # Sample Hotel: one-page website with real booking and a voice concierge
 
+[![Tests](https://github.com/SUDARSUN-24/sample-hotel/actions/workflows/tests.yml/badge.svg)](https://github.com/SUDARSUN-24/sample-hotel/actions/workflows/tests.yml)
+
 A fast, bilingual (Thai first, English second) one-page site for a small hotel or guesthouse. A
 first-time visitor on a phone can see the rooms, **check which rooms are free for their dates, see
 the total, and book**, or just **talk to the hotel**. They can ask "do you have a room this weekend
