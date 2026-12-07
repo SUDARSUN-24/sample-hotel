@@ -16,6 +16,15 @@ for two?" and get an answer out loud.
 All content is fictional demo content for "Sample Hotel" in Chiang Mai. Put a real hotel's details
 in only with the owner's permission.
 
+| | |
+| --- | --- |
+| **What it is** | A practice website for a made-up hotel in Chiang Mai: rooms, real booking, a front desk page and a voice concierge, in Thai and English |
+| **Live demo** | https://sample-hotel-demo.netlify.app (front desk: `/admin.html`) |
+| **Stack** | HTML, CSS and JavaScript (no framework), Netlify Functions and Netlify Blobs for booking, the Web Speech API for the concierge |
+| **Run it** | `npm install`, then `node tools/serve.mjs` and open http://localhost:8080. See [Preview it on your computer](#preview-it-on-your-computer) |
+| **Tests** | `npm test` (25 tests). They run on GitHub Actions for every push. More browser checks are listed in [Testing](#testing) |
+| **What I built** | I built all of it myself: the design, the booking backend, the front desk page, the voice concierge and the tests |
+
 ```
 sample-hotel/
 ├── site/                  ← THE WEBSITE (what visitors download)
